@@ -1,1 +1,28 @@
-<img width="2432" height="2268" alt="image" src="https://github.com/user-attachments/assets/88139ef0-102a-4757-9815-f8ca3b9c4525" />
+---
+layout: single
+author_profile: true
+title: "Federico Brigato"
+---
+
+# Federico Brigato
+
+Planning & Controlling EPC
+
+Benvenuto nel mio sito professionale.
+
+## Competenze
+
+- Project Planning
+- Progress Measurement
+- Forecasting
+- KPI Reporting
+- Primavera P6
+- Microsoft Project
+- SQL Server
+- Grafana
+
+## Contatti
+
+Email: brigatofederico@hotmail.com
+
+LinkedIn: https://www.linkedin.com/in/brigato-federico-0711977b/
