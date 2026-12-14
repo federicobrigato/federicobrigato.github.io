@@ -1,0 +1,16 @@
+---
+---
+
+@import "minimal-mistakes/skins/default";
+@import "minimal-mistakes";
+
+.masthead {
+  background-color: #1f4e79;
+  border-bottom: none;
+}
+
+.masthead .site-title,
+.masthead .site-title a,
+.masthead__menu-item a {
+  color: #ffffff;
+}
