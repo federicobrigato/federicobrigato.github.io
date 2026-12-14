@@ -22,7 +22,8 @@ Planning & Controlling EPC
 [Download my CV (PDF)](/assets/docs/CV_Federico_Brigato.pdf)
 ## Contact
 
-<img width="2504" height="2268" alt="image" src="https://github.com/user-attachments/assets/96efe931-26df-41b1-8219-216f7f2de96f" />
+<img width="3720" height="2268" alt="image" src="https://github.com/user-attachments/assets/56d0c1b9-d144-4300-809b-2333f85df1cc" />
+
 
 
 
