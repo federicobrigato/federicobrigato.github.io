@@ -16,7 +16,9 @@
 .masthead__inner-wrap::before {
   content: "Welcome to my professional website.";
   display: block;
+  width: 100%;
   text-align: center;
+  white-space: nowrap;
   color: #ffffff;
   font-size: 1em;
   font-weight: bold;
