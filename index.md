@@ -1,9 +1,8 @@
 ---
 layout: single
 author_profile: true
+title: ""
 ---
-
-# Federico Brigato
 
 Planning & Controlling EPC
 
