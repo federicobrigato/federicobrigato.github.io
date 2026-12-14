@@ -26,4 +26,6 @@ Email: brigatofederico@hotmail.com
 
 Phone: [+39 333 9681514](tel:+393339681514)
 
-LinkedIn: https://www.linkedin.com/in/brigato-federico-0711977b/
+<img width="4032" height="576" alt="image" src="https://github.com/user-attachments/assets/6987e17a-f63b-4813-a879-911f778651d5" />
+
+
