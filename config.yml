@@ -1,0 +1,11 @@
+title: "Federico Brigato"
+name: "Federico Brigato"
+ 
+remote_theme: "mmistakes/minimal-mistakes"
+ 
+plugins:
+  - jekyll-include-cache
+ 
+author:
+  name: "Federico Brigato"
+  bio: "Planning & Controlling EPC"
