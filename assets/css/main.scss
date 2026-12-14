@@ -29,5 +29,7 @@
   color: #ffffff;
 }
 body {
-  background: #ffffff url("/assets/images/gantt-bg.png") center top / cover no-repeat fixed;
+  background:
+    linear-gradient(rgba(255,255,255,0.6), rgba(255,255,255,0.6)),
+    url("/assets/images/gantt-bg.png") center top / cover no-repeat fixed;
 }
