@@ -22,10 +22,7 @@ Planning & Controlling EPC
 [Download my CV (PDF)](/assets/docs/CV_Federico_Brigato.pdf)
 ## Contact
 
-Email: brigatofederico@hotmail.com
+<img width="2504" height="2268" alt="image" src="https://github.com/user-attachments/assets/96efe931-26df-41b1-8219-216f7f2de96f" />
 
-Phone: [+39 333 9681514](tel:+393339681514)
-
-<img width="4032" height="576" alt="image" src="https://github.com/user-attachments/assets/6987e17a-f63b-4813-a879-911f778651d5" />
 
 
