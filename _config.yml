@@ -1,4 +1,7 @@
 title: "Federico Brigato"
+description: "Planning & Controlling for EPC projects - 30 years of experience across industrial and infrastructure sectors"
+url: "https://federicobrigato.github.io"
+locale: "en-US"
 
 remote_theme: "mmistakes/minimal-mistakes"
 
@@ -15,4 +18,5 @@ author:
   links:
     - label: "LinkedIn"
       icon: "fab fa-linkedin"
-      url: "https://www.linkedin.com"
+      url: "https://www.linkedin.com/in/brigato-federico-0711977b/"
+
