@@ -6,8 +6,6 @@ title: ""
 
 Planning & Controlling EPC
 
-Welcome to my professional website.
-
 ## Skill
 
 - Project Planning
@@ -18,9 +16,14 @@ Welcome to my professional website.
 - Microsoft Project
 - SQL Server
 - Grafana
+  
+## Curriculum Vitae
 
+[Download my CV (PDF)](/assets/docs/CV_Federico_Brigato.pdf)
 ## Contact
 
 Email: brigatofederico@hotmail.com
-Telephon: [+39 333 9681514](tel:+393339681514)
+
+Phone: [+39 333 9681514](tel:+393339681514)
+
 LinkedIn: https://www.linkedin.com/in/brigato-federico-0711977b/
