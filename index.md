@@ -6,9 +6,9 @@ title: ""
 
 Planning & Controlling EPC
 
-Benvenuto nel mio sito professionale.
+Welcome to my professional website.
 
-## Competenze
+## Skill
 
 - Project Planning
 - Progress Measurement
@@ -19,8 +19,8 @@ Benvenuto nel mio sito professionale.
 - SQL Server
 - Grafana
 
-## Contatti
+## Contact
 
 Email: brigatofederico@hotmail.com
-
+Telephon: [+39 333 9681514](tel:+393339681514)
 LinkedIn: https://www.linkedin.com/in/brigato-federico-0711977b/
